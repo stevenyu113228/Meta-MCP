@@ -1,0 +1,44 @@
+# Example MCP Servers Configuration
+# Copy this file to mcp_servers.yaml and customize for your needs
+
+mcp_servers:
+  # Example: Filesystem MCP Server
+  - name: filesystem-mcp
+    command: npx
+    args:
+      - -y
+      - @modelcontextprotocol/server-filesystem
+      - /tmp  # Change to your desired root directory
+    env: {}
+    enabled: true
+
+  # Example: Brave Search MCP Server
+  # Requires BRAVE_API_KEY environment variable
+  - name: brave-search
+    command: npx
+    args:
+      - -y
+      - @modelcontextprotocol/server-brave-search
+    env:
+      BRAVE_API_KEY: ${BRAVE_API_KEY}
+    enabled: false
+
+  # Example: SQLite MCP Server
+  - name: sqlite-mcp
+    command: npx
+    args:
+      - -y
+      - @modelcontextprotocol/server-sqlite
+      - /path/to/database.db
+    env: {}
+    enabled: false
+
+  # Example: Custom Python MCP Server
+  - name: custom-python-mcp
+    command: python
+    args:
+      - -m
+      - my_mcp_server
+    env:
+      CUSTOM_ENV_VAR: value
+    enabled: false

@@ -1,0 +1,54 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+.venv/
+venv/
+ENV/
+env/
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Data
+data/
+!data/.gitkeep
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+TODO.txt
+CLAUDE.md
+
+# Tests
+tests/
+htmlcov/
+.coverage
+
+# Frontend (if included)
+web/node_modules/
+web/dist/
+web/build/
+
+# Docker
+docker-compose.override.yml
+
+# Misc
+.DS_Store
+*.log
